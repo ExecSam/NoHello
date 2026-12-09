@@ -542,7 +542,7 @@ EngineResult RunEngine(const NoHelloConfig& cfg, HANDLE hStop)
 {
     WCHAR szCmd[2048];
     HRESULT hr = StringCchPrintfW(szCmd, ARRAYSIZE(szCmd),
-                                  L"\"%ls\" \"%ls\" verify --user \"%ls\" --timeout %lu",
+                                  L"\"%ls\" -I -B \"%ls\" verify --user \"%ls\" --timeout %lu",
                                   cfg.pythonExe, cfg.enginePath, cfg.username, cfg.timeoutSec);
     if (SUCCEEDED(hr) && cfg.dataDir[0])
     {

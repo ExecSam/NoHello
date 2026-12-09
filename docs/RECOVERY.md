@@ -8,9 +8,11 @@ black screen.
 CLSID: `{6B1E4D8A-3C2F-4E7B-9A51-0D2C8F1E7A43}`
 
 ## Option A: you can still sign in (password/PIN tile works)
-Run `setup\Uninstall-NoHello.ps1` as admin, or disable NoHello without
-uninstalling it:
+Open NoHello from the Start menu and switch face sign-in off, or uninstall it from
+Settings > Apps > Installed apps > NoHello. To take the tile off the sign-in screen
+from an elevated command prompt without uninstalling:
 ```
+reg delete "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Authentication\Credential Providers\{6B1E4D8A-3C2F-4E7B-9A51-0D2C8F1E7A43}" /f
 reg add HKLM\SOFTWARE\NoHello /v Enabled /t REG_DWORD /d 0 /f
 ```
 
@@ -53,5 +55,5 @@ and skips the provider:
 ren "C:\Program Files\NoHello\NoHelloCP.dll" NoHelloCP.dll.disabled
 ```
 
-Once you are back in Windows, run `Uninstall-NoHello.ps1` as admin to clean up
-the rest: the LSA secret, the ProgramData folder and the registry keys.
+Once you are back in Windows, uninstall NoHello from Settings > Apps > Installed apps
+to clean up the rest: the LSA secret, the ProgramData folder and the registry keys.

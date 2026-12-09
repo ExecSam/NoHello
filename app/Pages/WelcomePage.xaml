@@ -1,0 +1,53 @@
+<local:PageBase x:Class="NoHello.Pages.WelcomePage"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:local="clr-namespace:NoHello.Pages">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="250" />
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" VerticalAlignment="Center" Margin="0,0,24,0" HorizontalAlignment="Left">
+            <TextBlock Style="{StaticResource H1}" FontSize="34" Text="Sign in to Windows by looking at your camera" />
+            <TextBlock Style="{StaticResource Body}" Margin="0,14,0,0" FontSize="15" LineHeight="23"
+                       Text="NoHello adds a face sign-in tile to the lock screen. It works with the webcam you already have, and everything runs on this PC — no account, no cloud." />
+
+            <Grid Margin="0,30,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="36" />
+                    <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="18" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="18" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <TextBlock Style="{StaticResource Icon}" Text="&#xE72E;" Foreground="{StaticResource CyanBrush}" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="0,2,0,0" />
+                <StackPanel Grid.Column="1">
+                    <TextBlock Style="{StaticResource H2}" FontSize="15" Text="Your password and PIN still work" />
+                    <TextBlock Style="{StaticResource Small}" Margin="0,3,0,0" Text="They stay one click away on the sign-in screen, for whenever the camera can't see you." />
+                </StackPanel>
+
+                <TextBlock Grid.Row="2" Style="{StaticResource Icon}" Text="&#xE7BA;" Foreground="{StaticResource WarnBrush}" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="0,2,0,0" />
+                <StackPanel Grid.Row="2" Grid.Column="1">
+                    <TextBlock Style="{StaticResource H2}" FontSize="15" Text="A webcam sees colour, not depth" />
+                    <TextBlock Style="{StaticResource Small}" Margin="0,3,0,0"
+                               Text="NoHello checks for a live, moving face to make photos harder to use, but a good photo, video or 3D mask may still get through. Windows Hello with an infrared camera is stronger. Use NoHello for convenience on a PC you trust." />
+                </StackPanel>
+
+                <TextBlock Grid.Row="4" Style="{StaticResource Icon}" Text="&#xE916;" Foreground="{StaticResource PurpleBrush}" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="0,2,0,0" />
+                <StackPanel Grid.Row="4" Grid.Column="1">
+                    <TextBlock Style="{StaticResource H2}" FontSize="15" Text="Takes about two minutes" />
+                    <TextBlock Style="{StaticResource Small}" Margin="0,3,0,0" Text="Pick a camera, confirm your Windows password, then look at the camera while NoHello learns your face." />
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+
+        <!-- the README logo, with its black background keyed to transparency (Assets/logo.png) so it sits on the window background -->
+        <Image Grid.Column="1" Source="/Assets/logo.png" Width="262" Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="0,0,-10,40" RenderOptions.BitmapScalingMode="HighQuality" />
+    </Grid>
+</local:PageBase>

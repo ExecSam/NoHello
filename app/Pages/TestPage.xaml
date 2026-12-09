@@ -1,0 +1,67 @@
+<local:PageBase x:Class="NoHello.Pages.TestPage"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:local="clr-namespace:NoHello.Pages"
+                xmlns:c="clr-namespace:NoHello.Controls">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Style="{StaticResource H1}" Text="Check that it knows you" />
+            <TextBlock Style="{StaticResource Body}" Margin="0,8,0,0" MaxWidth="580" HorizontalAlignment="Left"
+                       Text="Look at the camera. This is the same check the lock screen runs." />
+        </StackPanel>
+
+        <Grid x:Name="Body" Grid.Row="1" Margin="0,22,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="26" />
+                <ColumnDefinition Width="220" />
+            </Grid.ColumnDefinitions>
+            <c:ScanView x:Name="View" />
+
+            <StackPanel Grid.Column="2">
+                <Grid Height="56">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition />
+                    </Grid.ColumnDefinitions>
+                    <Grid Width="44" Height="44">
+                        <Ellipse x:Name="BadgeBg" Fill="{StaticResource RaisedBrush}" />
+                        <TextBlock x:Name="BadgeIcon" Style="{StaticResource Icon}" FontSize="18" Text="&#xE721;" Foreground="{StaticResource MutedBrush}" />
+                    </Grid>
+                    <StackPanel Grid.Column="1" Margin="14,0,0,0" VerticalAlignment="Center">
+                        <TextBlock x:Name="ResultTitle" Style="{StaticResource H2}" FontSize="19" Text="Scanning…" />
+                        <TextBlock x:Name="ResultSub" Style="{StaticResource Small}" Text="Hold still and look at the camera" />
+                    </StackPanel>
+                </Grid>
+
+                <TextBlock Style="{StaticResource Small}" Margin="2,26,0,6" Foreground="{StaticResource TextBrush}" Text="Face match" />
+                <Grid Height="8">
+                    <Border CornerRadius="4" Background="{StaticResource RaisedBrush}" />
+                    <Border x:Name="MatchBar" CornerRadius="4" Background="{StaticResource AccentBrush}" HorizontalAlignment="Left" Width="0" />
+                    <Border x:Name="MatchMark" Width="2" Background="{StaticResource TextBrush}" Opacity="0.6" HorizontalAlignment="Left" Margin="-1,-3" />
+                </Grid>
+                <TextBlock x:Name="MatchText" Style="{StaticResource Small}" Margin="2,6,0,0" Text="Waiting for a face" />
+
+                <TextBlock Style="{StaticResource Small}" Margin="2,20,0,6" Foreground="{StaticResource TextBrush}" Text="Real person check" />
+                <Grid Height="8">
+                    <Border CornerRadius="4" Background="{StaticResource RaisedBrush}" />
+                    <Border x:Name="LiveBar" CornerRadius="4" Background="{StaticResource AccentBrush}" HorizontalAlignment="Left" Width="0" />
+                    <Border x:Name="LiveMark" Width="2" Background="{StaticResource TextBrush}" Opacity="0.6" HorizontalAlignment="Left" Margin="-1,-3" />
+                </Grid>
+                <TextBlock x:Name="LiveText" Style="{StaticResource Small}" Margin="2,6,0,0" Text="Waiting for a face" />
+
+                <TextBlock Style="{StaticResource Small}" Margin="2,20,0,0" Foreground="{StaticResource FaintBrush}"
+                           Text="The white tick on each bar is the level NoHello needs before it signs you in." />
+
+                <StackPanel x:Name="Actions" Margin="2,22,0,0" Visibility="Collapsed">
+                    <Button x:Name="RetryButton" Style="{StaticResource LinkButton}" Content="Scan again" HorizontalAlignment="Left" Click="Retry_Click" />
+                    <Button x:Name="ReenrolButton" Style="{StaticResource LinkButton}" Content="Scan my face again" HorizontalAlignment="Left" Margin="0,10,0,0" Click="Reenrol_Click" />
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</local:PageBase>

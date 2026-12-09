@@ -1,5 +1,6 @@
 # Build output (C++ credential provider)
-build/
+cp/build/
+/build/cache/
 out/
 bin/
 obj/

@@ -1,0 +1,55 @@
+<local:PageBase x:Class="NoHello.Pages.EnrollPage"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:local="clr-namespace:NoHello.Pages"
+                xmlns:c="clr-namespace:NoHello.Controls">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Style="{StaticResource H1}" Text="Teach NoHello your face" />
+            <TextBlock Style="{StaticResource Body}" Margin="0,8,0,0" MaxWidth="580" HorizontalAlignment="Left"
+                       Text="Sit the way you normally do at this PC and follow the prompts. It takes about 20 seconds." />
+        </StackPanel>
+
+        <Grid x:Name="Body" Grid.Row="1" Margin="0,22,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="26" />
+                <ColumnDefinition Width="200" />
+            </Grid.ColumnDefinitions>
+
+            <Grid>
+                <c:ScanView x:Name="View" />
+                <!-- pose prompt -->
+                <Border x:Name="PromptPill" VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0,0,0,26" CornerRadius="22" Padding="18,10,22,10" Background="#D90E0E16" BorderBrush="{StaticResource StrokeBrush}" BorderThickness="1" Opacity="0">
+                    <StackPanel Orientation="Horizontal">
+                        <Grid Width="26" Height="22" Margin="0,0,10,0">
+                            <TextBlock x:Name="Arrow" Style="{StaticResource Icon}" FontSize="18" Text="&#xE72B;" Foreground="{StaticResource CyanBrush}" Effect="{StaticResource CyanGlow}">
+                                <TextBlock.RenderTransform>
+                                    <TranslateTransform x:Name="ArrowMove" />
+                                </TextBlock.RenderTransform>
+                            </TextBlock>
+                        </Grid>
+                        <TextBlock x:Name="PromptText" FontFamily="{StaticResource DisplayFont}" FontSize="17" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" VerticalAlignment="Center" Text="Look straight at the camera" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <StackPanel Grid.Column="2" VerticalAlignment="Top">
+                <Grid Width="176" Height="176" HorizontalAlignment="Left">
+                    <c:ProgressRing x:Name="Ring" Thickness="7" />
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock x:Name="Percent" Text="0%" FontFamily="{StaticResource DisplayFont}" FontSize="36" FontWeight="SemiBold" HorizontalAlignment="Center" Foreground="{StaticResource TextBrush}" />
+                        <TextBlock x:Name="StepText" Text="Ready" Style="{StaticResource Small}" HorizontalAlignment="Center" />
+                    </StackPanel>
+                </Grid>
+                <TextBlock x:Name="HintText" Style="{StaticResource Body}" Margin="2,22,0,0" Foreground="{StaticResource TextBrush}" Text="Check you're centred in the frame, then start the scan." />
+                <TextBlock Style="{StaticResource Small}" Margin="2,18,0,0" Foreground="{StaticResource FaintBrush}"
+                           Text="Take off sunglasses or a hat. Have light in front of you, not behind." />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</local:PageBase>

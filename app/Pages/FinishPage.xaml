@@ -1,0 +1,58 @@
+<local:PageBase x:Class="NoHello.Pages.FinishPage"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:local="clr-namespace:NoHello.Pages"
+                xmlns:c="clr-namespace:NoHello.Controls">
+    <Grid VerticalAlignment="Center" HorizontalAlignment="Left" MaxWidth="560">
+        <!-- working -->
+        <StackPanel x:Name="Working">
+            <c:ProgressRing Width="64" Height="64" Thickness="5" Value="0.3" HorizontalAlignment="Left" RenderTransformOrigin="0.5,0.5">
+                <c:ProgressRing.RenderTransform>
+                    <RotateTransform x:Name="SpinRot" />
+                </c:ProgressRing.RenderTransform>
+            </c:ProgressRing>
+            <TextBlock x:Name="WorkingTitle" Style="{StaticResource H1}" Margin="0,26,0,0" Text="Turning on face sign-in…" />
+            <TextBlock x:Name="WorkingBody" Style="{StaticResource Body}" Margin="0,10,0,0" Text="Adding the NoHello tile to the Windows sign-in screen." />
+        </StackPanel>
+
+        <!-- done -->
+        <StackPanel x:Name="Done" Visibility="Collapsed">
+            <Grid Width="84" Height="84" HorizontalAlignment="Left">
+                <Ellipse Fill="{StaticResource AccentDiagBrush}" Effect="{StaticResource PurpleGlow}" />
+                <TextBlock Style="{StaticResource Icon}" Text="&#xE73E;" FontSize="34" Foreground="White" />
+                <Grid.RenderTransform>
+                    <ScaleTransform x:Name="DoneScale" CenterX="42" CenterY="42" />
+                </Grid.RenderTransform>
+            </Grid>
+            <TextBlock Style="{StaticResource H1}" FontSize="34" Margin="0,28,0,0" Text="You're all set" />
+            <TextBlock Style="{StaticResource Body}" FontSize="15" LineHeight="23" Margin="0,12,0,0"
+                       Text="Lock your PC and look at the camera. NoHello signs you in when it recognises you. If it doesn't, your password and PIN are right there on the same screen." />
+            <StackPanel Orientation="Horizontal" Margin="0,30,0,0">
+                <TextBlock Style="{StaticResource Body}" Foreground="{StaticResource TextBrush}" VerticalAlignment="Center" Text="Try it now:" Margin="0,0,14,0" />
+                <Border CornerRadius="9" BorderBrush="{StaticResource StrokeBrush}" BorderThickness="1,1,1,3" Background="{StaticResource RaisedBrush}" Padding="12,8" MinWidth="44" Height="38">
+                    <UniformGrid Rows="2" Columns="2" Width="15" Height="15" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <Rectangle Fill="{StaticResource TextBrush}" Margin="0,0,1,1" />
+                        <Rectangle Fill="{StaticResource TextBrush}" Margin="1,0,0,1" />
+                        <Rectangle Fill="{StaticResource TextBrush}" Margin="0,1,1,0" />
+                        <Rectangle Fill="{StaticResource TextBrush}" Margin="1,1,0,0" />
+                    </UniformGrid>
+                </Border>
+                <TextBlock Text="+" Margin="10,0" VerticalAlignment="Center" Foreground="{StaticResource MutedBrush}" FontSize="16" />
+                <Border CornerRadius="9" BorderBrush="{StaticResource StrokeBrush}" BorderThickness="1,1,1,3" Background="{StaticResource RaisedBrush}" Padding="14,5" MinWidth="44" Height="38">
+                    <TextBlock Text="L" FontSize="16" FontWeight="SemiBold" HorizontalAlignment="Center" Foreground="{StaticResource TextBrush}" />
+                </Border>
+            </StackPanel>
+            <TextBlock x:Name="SystemWarn" Style="{StaticResource Body}" Visibility="Collapsed" Margin="0,22,0,0" Foreground="{StaticResource WarnBrush}" />
+        </StackPanel>
+
+        <!-- failed -->
+        <StackPanel x:Name="Failed" Visibility="Collapsed">
+            <Grid Width="64" Height="64" HorizontalAlignment="Left">
+                <Ellipse Fill="#26FF5C7A" />
+                <TextBlock Style="{StaticResource Icon}" Text="&#xE783;" FontSize="26" Foreground="{StaticResource ErrBrush}" />
+            </Grid>
+            <TextBlock Style="{StaticResource H1}" Margin="0,26,0,0" Text="Face sign-in isn't on yet" />
+            <TextBlock x:Name="FailText" Style="{StaticResource Body}" Margin="0,10,0,0" />
+        </StackPanel>
+    </Grid>
+</local:PageBase>

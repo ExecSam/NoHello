@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Removes the NoHello credential provider registration. Password/PIN sign-in is unaffected.
+
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Authentication\Credential Providers\{6B1E4D8A-3C2F-4E7B-9A51-0D2C8F1E7A43}]
+
+[-HKEY_CLASSES_ROOT\CLSID\{6B1E4D8A-3C2F-4E7B-9A51-0D2C8F1E7A43}]

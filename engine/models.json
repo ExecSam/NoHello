@@ -1,0 +1,29 @@
+{
+  "_comment": "Models fetched by `nohello_engine.py fetch-models` into <data-dir>\\models. Every file is SHA256-verified on download AND on every engine load.",
+  "models": {
+    "detector": {
+      "file": "face_detection_yunet_2023mar.onnx",
+      "url": "https://github.com/opencv/opencv_zoo/raw/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "size": 232589,
+      "license": "MIT (opencv_zoo, YuNet)",
+      "source": "https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet"
+    },
+    "recognizer": {
+      "file": "face_recognition_sface_2021dec.onnx",
+      "url": "https://github.com/opencv/opencv_zoo/raw/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_recognition_sface/face_recognition_sface_2021dec.onnx",
+      "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+      "size": 38696353,
+      "license": "Apache-2.0 (opencv_zoo, SFace)",
+      "source": "https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface"
+    },
+    "antispoof": {
+      "file": "MiniFASNetV2.onnx",
+      "url": "https://github.com/yakhyo/face-anti-spoofing/releases/download/weights/MiniFASNetV2.onnx",
+      "sha256": "b32929adc2d9c34b9486f8c4c7bc97c1b69bc0ea9befefc380e4faae4e463907",
+      "size": 1743581,
+      "license": "Apache-2.0 (ONNX export of minivision-ai/Silent-Face-Anti-Spoofing MiniFASNetV2)",
+      "source": "https://github.com/yakhyo/face-anti-spoofing"
+    }
+  }
+}

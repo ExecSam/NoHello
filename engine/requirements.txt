@@ -1,0 +1,4 @@
+# Tested on CPython 3.14 (win_amd64). opencv-python 5.1 provides cv2.FaceDetectorYN,
+# cv2.FaceRecognizerSF and cv2.dnn ONNX import (used for MiniFASNet) - no onnxruntime needed.
+opencv-python==5.1.0.95
+numpy==2.5.5

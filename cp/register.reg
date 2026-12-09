@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; NoHello credential provider registration (template).
+; Adjust the InprocServer32 path if NoHelloCP.dll is installed elsewhere.
+; Setup (setup\Install-NoHello.ps1) does this for you; use this only for manual installs.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Authentication\Credential Providers\{6B1E4D8A-3C2F-4E7B-9A51-0D2C8F1E7A43}]
+@="NoHello"
+
+[HKEY_CLASSES_ROOT\CLSID\{6B1E4D8A-3C2F-4E7B-9A51-0D2C8F1E7A43}]
+@="NoHello"
+
+[HKEY_CLASSES_ROOT\CLSID\{6B1E4D8A-3C2F-4E7B-9A51-0D2C8F1E7A43}\InprocServer32]
+@="C:\\Program Files\\NoHello\\NoHelloCP.dll"
+"ThreadingModel"="Apartment"

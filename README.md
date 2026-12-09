@@ -1,11 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/logo-dark.svg">
-    <img src="docs/assets/readme/logo.svg" width="220" alt="NoHello logo: a face inside a scanning frame">
-  </picture>
+  <img src="docs/assets/readme/logo.png" width="560" alt="NoHello: a neon face inside a scanning frame above the NoHello wordmark">
 </p>
-
-<h1 align="center">NoHello</h1>
 
 <p align="center">
   Face sign-in for Windows with the webcam you already have.<br>

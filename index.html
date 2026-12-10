@@ -33,7 +33,6 @@
 
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span> Free &amp; open source · Windows 10 / 11</p>
       <h1>Look at your webcam.<br><span class="grad">You're in.</span></h1>
       <p class="lede">NoHello adds face sign-in to the Windows lock screen using the camera you already own. You don't need an IR sensor or an account, and nothing leaves your PC.</p>
       <div class="cta">
@@ -43,7 +42,7 @@
         </a>
         <a class="btn ghost" href="https://github.com/ExecSam/NoHello">View source</a>
       </div>
-      <p class="meta" id="meta">x64 · offline installer · MIT licence</p>
+      <p class="meta" id="meta">Windows 10 / 11 x64 · free and open source (MIT)</p>
     </div>
 
     <div class="scanner" aria-hidden="true">
@@ -129,7 +128,6 @@
   <section class="security" id="security">
     <div class="card">
       <div>
-        <p class="eyebrow warn"><span class="dot"></span> Be honest about it</p>
         <h2>A convenience, not a security upgrade</h2>
         <p>An ordinary RGB camera is easier to fool than IR Windows Hello. A good photo, video or mask has a much better chance. Your password is stored on the PC as an encrypted LSA secret that only SYSTEM can read, which also means any admin or admin-level malware could recover it.</p>
         <p><b>Good fit:</b> a personal PC in a place you trust, where you're tired of typing your password fifty times a day.<br>
@@ -199,7 +197,7 @@ fetch("https://api.github.com/repos/ExecSam/NoHello/releases/latest")
     if (!exe) return;
     const mb = Math.round(exe.size / 1048576);
     for (const id of ["dl", "dl2"]) document.getElementById(id).href = exe.browser_download_url;
-    document.getElementById("meta").textContent = `${rel.tag_name} · ${mb} MB · x64 · offline installer · MIT licence`;
+    document.getElementById("meta").textContent = `${rel.tag_name} · ${mb} MB · Windows 10 / 11 x64 · free and open source (MIT)`;
     const sum = rel.assets.find(a => /\.sha256$/i.test(a.name));
     if (sum) document.getElementById("sha").innerHTML =
       `${exe.name} · <a href="${sum.browser_download_url}">SHA-256</a> · <a href="${rel.html_url}">release notes</a>`;

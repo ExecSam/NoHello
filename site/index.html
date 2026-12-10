@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoHello: face sign-in for Windows, with any webcam</title>
+<meta name="description" content="Face sign-in for Windows with the webcam you already have. No IR camera, no cloud, no account. Free and open source.">
+<meta name="theme-color" content="#07070B">
+<meta property="og:title" content="NoHello: face sign-in for Windows, with any webcam">
+<meta property="og:description" content="No IR camera, no cloud, no account. Your password is always still there.">
+<meta property="og:image" content="https://execsam.github.io/NoHello/assets/og.png">
+<meta property="og:url" content="https://execsam.github.io/NoHello/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/glyph.png" alt="" width="28" height="28"><span>No<b>Hello</b></span></a>
+  <nav>
+    <a href="#how">How it works</a>
+    <a href="#security">Security</a>
+    <a href="#install">Install</a>
+    <a class="gh" href="https://github.com/ExecSam/NoHello" aria-label="Source on GitHub">
+      <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>Source</span>
+    </a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Free &amp; open source · Windows 10 / 11</p>
+      <h1>Look at your webcam.<br><span class="grad">You're in.</span></h1>
+      <p class="lede">NoHello adds face sign-in to the Windows lock screen using the camera you already own. You don't need an IR sensor or an account, and nothing leaves your PC.</p>
+      <div class="cta">
+        <a class="btn primary" id="dl" href="https://github.com/ExecSam/NoHello/releases/latest">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
+          <span>Download for Windows</span>
+        </a>
+        <a class="btn ghost" href="https://github.com/ExecSam/NoHello">View source</a>
+      </div>
+      <p class="meta" id="meta">x64 · offline installer · MIT licence</p>
+    </div>
+
+    <div class="scanner" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="frame">
+        <img src="assets/glyph.png" alt="">
+        <div class="beam"></div>
+      </div>
+      <div class="status">
+        <span class="s scan"><span class="spin"></span>Looking for you…</span>
+        <span class="s ok"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Welcome back</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <article>
+      <div class="ic">
+        <svg viewBox="0 0 24 24"><path d="M15 8v8H5V8h10m1-2H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4V7a1 1 0 0 0-1-1Z"/></svg>
+      </div>
+      <h3>Any webcam</h3>
+      <p>It works with a laptop's built-in camera or a cheap USB one. Windows Hello needs an IR camera; NoHello doesn't.</p>
+    </article>
+    <article>
+      <div class="ic">
+        <svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4Zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8Z"/></svg>
+      </div>
+      <h3>Fully offline</h3>
+      <p>Recognition runs locally. Your face is stored as numbers, not photos, in a folder only admins can read.</p>
+    </article>
+    <article>
+      <div class="ic">
+        <svg viewBox="0 0 24 24"><path d="M12.65 10A6 6 0 1 0 7 18a6 6 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65ZM7 14a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>
+      </div>
+      <h3>Password stays</h3>
+      <p>NoHello sits next to your password and PIN and never replaces them, so you can always sign in the usual way.</p>
+    </article>
+    <article>
+      <div class="ic">
+        <svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-9 14-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9Z"/></svg>
+      </div>
+      <h3>Two-minute setup</h3>
+      <p>A guided app helps you pick a camera, confirm your password, enrol your face and test it before switching anything on.</p>
+    </article>
+  </section>
+
+  <section class="how" id="how">
+    <h2>How it works</h2>
+    <p class="sub">NoHello is a standard Windows <em>credential provider</em>, the same kind of plug-in behind the password and PIN tiles, with its own local face engine.</p>
+    <ol class="flow">
+      <li>
+        <span class="n">01</span>
+        <h4>You lock the screen</h4>
+        <p>LogonUI loads the NoHello tile next to your password and PIN, and it starts a face scan straight away.</p>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <h4>The engine checks for you</h4>
+        <p>A sandboxed local engine (ONNX + OpenCV) detects and matches your face, runs a liveness check, and needs several matching frames in a row.</p>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <h4>Windows signs you in</h4>
+        <p>On a match, NoHello reads your password from a SYSTEM-only LSA secret and does a normal Windows logon. It makes one attempt per match and never loops.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="setup">
+    <div class="setup-copy">
+      <h2>Set up in five steps</h2>
+      <p class="sub">The installer includes everything: the Python runtime, the engine and SHA-256-pinned models. It needs no internet connection, and your lock screen doesn't change until you finish setup.</p>
+    </div>
+    <ul class="steps">
+      <li><b>Camera</b><span>Pick your webcam from live previews</span></li>
+      <li><b>Account</b><span>Confirm your password. NoHello checks it with Windows first and never logs it</span></li>
+      <li><b>Face</b><span>Follow the pose prompts while the ring fills</span></li>
+      <li><b>Test</b><span>Run live recognition with match and liveness scores</span></li>
+      <li><b>Finish</b><span>Face sign-in is on. Press Win + L and try it</span></li>
+    </ul>
+  </section>
+
+  <section class="security" id="security">
+    <div class="card">
+      <div>
+        <p class="eyebrow warn"><span class="dot"></span> Be honest about it</p>
+        <h2>A convenience, not a security upgrade</h2>
+        <p>An ordinary RGB camera is easier to fool than IR Windows Hello. A good photo, video or mask has a much better chance. Your password is stored on the PC as an encrypted LSA secret that only SYSTEM can read, which also means any admin or admin-level malware could recover it.</p>
+        <p><b>Good fit:</b> a personal PC in a place you trust, where you're tired of typing your password fifty times a day.<br>
+           <b>Not a good fit:</b> shared or work machines, or anywhere policy requires certified biometrics.</p>
+      </div>
+      <a class="btn ghost" href="https://github.com/ExecSam/NoHello#security-model">Read the full security model</a>
+    </div>
+  </section>
+
+  <section class="install" id="install">
+    <h2>Get NoHello</h2>
+    <div class="grid">
+      <div class="box">
+        <h4>Requirements</h4>
+        <ul>
+          <li>Windows 10 or 11, x64</li>
+          <li>A <b>local</b> account with a password</li>
+          <li>Any webcam Windows can see</li>
+          <li>Administrator rights to install</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h4>Install</h4>
+        <ol>
+          <li>Download <code>NoHello-Setup.exe</code></li>
+          <li>Run it and approve the admin prompt</li>
+          <li>Follow the setup guide</li>
+          <li>Lock with <kbd>Win</kbd> + <kbd>L</kbd> and look at the camera</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h4>If something goes wrong</h4>
+        <ul>
+          <li>Use <b>Sign-in options</b> to sign in with your password</li>
+          <li>Uninstall from Settings › Apps to remove everything</li>
+          <li>Offline <a href="https://github.com/ExecSam/NoHello/blob/main/docs/RECOVERY.md">recovery steps</a> from WinRE</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cta center">
+      <a class="btn primary" id="dl2" href="https://github.com/ExecSam/NoHello/releases/latest">Download the latest release</a>
+      <a class="btn ghost" href="https://github.com/ExecSam/NoHello#building-from-source">Build from source</a>
+    </div>
+    <p class="meta center" id="sha"></p>
+  </section>
+
+</main>
+
+<footer>
+  <a class="brand" href="#top"><img src="assets/glyph.png" alt="" width="22" height="22"><span>No<b>Hello</b></span></a>
+  <nav>
+    <a href="https://github.com/ExecSam/NoHello">GitHub</a>
+    <a href="https://github.com/ExecSam/NoHello/releases">Releases</a>
+    <a href="https://github.com/ExecSam/NoHello/issues">Issues</a>
+    <a href="https://github.com/ExecSam/NoHello/blob/main/SECURITY.md">Security</a>
+    <a href="https://github.com/ExecSam/NoHello/blob/main/LICENSE">MIT licence</a>
+  </nav>
+  <p>© 2026 Sam Jackaman. Not affiliated with Microsoft. Windows Hello is a trademark of Microsoft.</p>
+</footer>
+
+<script>
+// Point the download buttons at the latest installer and show its version. If this fails, they link to the releases page.
+fetch("https://api.github.com/repos/ExecSam/NoHello/releases/latest")
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(rel => {
+    const exe = rel.assets.find(a => /\.exe$/i.test(a.name));
+    if (!exe) return;
+    const mb = Math.round(exe.size / 1048576);
+    for (const id of ["dl", "dl2"]) document.getElementById(id).href = exe.browser_download_url;
+    document.getElementById("meta").textContent = `${rel.tag_name} · ${mb} MB · x64 · offline installer · MIT licence`;
+    const sum = rel.assets.find(a => /\.sha256$/i.test(a.name));
+    if (sum) document.getElementById("sha").innerHTML =
+      `${exe.name} · <a href="${sum.browser_download_url}">SHA-256</a> · <a href="${rel.html_url}">release notes</a>`;
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
